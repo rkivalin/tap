@@ -1,24 +1,24 @@
 class Dnsforge < Formula
   desc "Declarative DNS zone manager with Rhai scripting"
   homepage "https://github.com/rkivalin/dnsforge"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/rkivalin/dnsforge/releases/download/v0.1.0/dnsforge-macos-arm64.tar.gz"
-      sha256 "25c83344ca3ebb80de7abbe5c1e97b93c0378fa3c22781f5c8d47adb461617df"
+      url "https://github.com/rkivalin/dnsforge/releases/download/v0.2.0/dnsforge-macos-arm64.tar.gz"
+      sha256 "a344fe333e149d8db89956b06ebaacba87b3d526b32c297a09ed60b5cbf30106"
     else
-      url "https://github.com/rkivalin/dnsforge/releases/download/v0.1.0/dnsforge-macos-amd64.tar.gz"
-      sha256 "e454482e12f71341e3c8d6df1da213f5eda1d84a4bb0745f592b0c8f6bab95f4"
+      url "https://github.com/rkivalin/dnsforge/releases/download/v0.2.0/dnsforge-macos-amd64.tar.gz"
+      sha256 "dbc691d615a244ffba7db5965e5eccd73d2eb30a8e2b90d67c3296c62fdba15c"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/rkivalin/dnsforge/releases/download/v0.1.0/dnsforge-linux-arm64.tar.gz"
-      sha256 "7ea051aebda0940082bcf9068bb2017902101858b18fd732d541d183d1f58080"
+      url "https://github.com/rkivalin/dnsforge/releases/download/v0.2.0/dnsforge-linux-arm64.tar.gz"
+      sha256 "8276a457859e1d3c828c5df0313fb9f558b27b6a24a55b083f096b8b73475c32"
     else
-      url "https://github.com/rkivalin/dnsforge/releases/download/v0.1.0/dnsforge-linux-amd64.tar.gz"
-      sha256 "609f1456a8df9f802eac1b764d6580c8de580d2f0dd7f8cc78937dc445a72ddd"
+      url "https://github.com/rkivalin/dnsforge/releases/download/v0.2.0/dnsforge-linux-amd64.tar.gz"
+      sha256 "073153063501252a91bb0a9d948ec6f94d8f9adca453889ecaa1d46c23a9fa63"
     end
   end
 
